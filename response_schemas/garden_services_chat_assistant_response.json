@@ -1,0 +1,14 @@
+{
+  "agent_name": "Garden Services Chat Assistant",
+  "agent_id": "699390d2a32ee9244077111c",
+  "description": "Answers visitor questions about available gardening services, service areas across Dublin, general pricing guidance, availability, and booking process for Dublin Garden Services.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "response": "string"
+  },
+  "example_response": {
+    "response": "The assistant's response to the visitor's question"
+  }
+}

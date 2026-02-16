@@ -1,0 +1,10 @@
+{
+  "agent_name": "Garden Services Chat Assistant",
+  "agent_id": "699390d2a32ee9244077111c",
+  "agent_type": "json",
+  "accessor": "result.response",
+  "has_module_outputs": false,
+  "response_schema": {
+    "response": "string - The assistant's response to the visitor's question"
+  }
+}

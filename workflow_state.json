@@ -1,0 +1,14 @@
+{
+  "agents": {
+    "garden_services_chat_assistant": {
+      "agent_id": "699390d2a32ee9244077111c",
+      "name": "Garden Services Chat Assistant",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "agent_type": "json",
+      "node_id": "chat_agent"
+    }
+  },
+  "workflow_created": true,
+  "total_agents": 1
+}

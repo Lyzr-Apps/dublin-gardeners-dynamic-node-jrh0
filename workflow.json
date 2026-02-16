@@ -1,0 +1,39 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Visitor Chat Message",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "chat_agent",
+      "type": "Agent",
+      "label": "Garden Services Chat Assistant",
+      "nodeCategory": "agent",
+      "agent_id": "699390d2a32ee9244077111c",
+      "agent_name": "Garden Services Chat Assistant",
+      "description": "Answers visitor questions about available gardening services, service areas across Dublin, general pricing guidance, availability, and booking process for Dublin Garden Services.",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.5,
+      "top_p": 0.95
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Chat Response",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "chat_agent"
+    },
+    {
+      "source": "chat_agent",
+      "target": "output_node"
+    }
+  ]
+}
